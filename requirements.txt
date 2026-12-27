@@ -1,0 +1,7 @@
+pandas==2.2.3
+numpy
+scipy
+duckdb==2.0.1
+pyarrow
+streamlit==1.69.0
+reportlab
